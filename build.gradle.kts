@@ -5,7 +5,7 @@ val k9rapidVersion = "1.20261124101039-3de67d0"
 val ktorVersion = "3.6.2"
 val dusseldorfKtorVersion = "8.0.8"
 val jsonassertVersion = "1.5.3"
-val nettyVersion = "4.2.21.Final"
+val nettyVersion = "4.2.22.Final"
 
 // Database
 val flywayVersion = "13.13.0"
